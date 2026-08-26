@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+
+I am Harshet. 
+I am currently studying in Crescent Engineering College
 <!--
 **M1skR3N/M1skR3N** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
